@@ -1,0 +1,18 @@
+{
+  "format_version": 2,
+  "header": {
+    "description": "Don't leak your base in Servers by §eWes",
+    "name": "Ore hider",
+    "uuid": "7ba8b09c-4168-4c53-970f-2821e4f22af7",
+    "version": [0, 0, 1],
+    "min_engine_version": [1, 13, 0]
+  },
+  "modules": [
+    {
+      "description": "Don't leak your base in Servers by §eWes",
+      "type": "resources",
+      "uuid": "93a65b7d-0a68-4f30-b8c0-b19bb2d07378",
+      "version": [0, 0, 1]
+    }
+  ]
+}
